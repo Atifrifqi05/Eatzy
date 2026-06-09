@@ -1,4 +1,4 @@
-Requirements: Visual Studio 2022 (Community edition is free)
+Requirements: Visual Studio 2022 
 
 1. Extract the ZIP file to a folder on your PC
 2. Open OMC/OMC.sln in Visual Studio 2022
